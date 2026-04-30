@@ -29,22 +29,17 @@ Passionate about transforming raw data into meaningful insights using data analy
 ## Featured Projects
 
 ### 📊 Insurance Analytics Dashboard
-
-Built an interactive analytics dashboard to monitor premium amounts, revenue opportunities, renewals, cross-sell performance, and yearly business meetings using Power BI, Tableau, Excel and SQL.
+[View project](https://github.com/ShaikMeheraj/insurance-analytics-project)
 
 ### 👨‍💼 HR Analytics Dashboard
-
-Developed an HR dashboard analyzing attrition distribution, salary by job role, department-wise attrition, and employee trends.
+[View Project](https://github.com/ShaikMeheraj/hr-analytics-project)
 
 ### 🛒 Olist Store Analysis
-
-Performed e-commerce sales analysis using Excel, Power BI, SQL and Tableau to uncover customer trends, revenue insights, and product performance.
-
-
+[View Project](https://github.com/ShaikMeheraj/Olist-ecommerce-sales-analysis)
 
 ## 🌐 Connect With Me
 
-* GitHub: 
-* LinkedIn: 
+* GitHub: https://github.com/ShaikMeheraj
+* LinkedIn: https://www.linkedin.com/in/meherajshaik
 * Email: shaikmeheraj308@gmail.com
 
