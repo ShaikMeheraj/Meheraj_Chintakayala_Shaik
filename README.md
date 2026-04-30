@@ -1,23 +1,9 @@
-# Meheraj_Chintakayala_Shaik
+# Hi there, I'm Meheraj Shaik👋
 
-# Hi there, I'm Meheraj Shaik 
-
-## Aspiring Data Analyst
+## About me
 
 Passionate about transforming raw data into meaningful insights using data analytics and visualization tools. Skilled in SQL, Power BI, Tableau, Excel, and Python with hands-on experience building interactive dashboards and analytical projects.
 
-
-## About Me
-
-* 🎓 2025 B.Tech CSE Graduate
-* 📊 Interested in Data Analytics and Business Intelligence
-* 📈 Skilled in creating interactive dashboards and reports
-* 💡 Passionate about solving real-world problems using data
-* 🌱 Currently improving SQL, Python, and Data Visualization skills
-* 📫 Open to internships and entry-level opportunities
-
-
-## 🛠️ Tech Stack
 
 ### Languages & Tools
 
@@ -62,4 +48,3 @@ Performed e-commerce sales analysis using Excel, Power BI, SQL and Tableau to un
 * LinkedIn: 
 * Email: shaikmeheraj308@gmail.com
 
-⭐ Always eager to learn, build, and grow in the field of Data Analytics and Technology.
